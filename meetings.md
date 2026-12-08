@@ -33,7 +33,7 @@ By the end of this talk, you'll have:
 Evan is a serial international speaker and engineering productivity advocate who values frictionless simplicity, taming tech debt, thinking in systems, and tightening feedback loops - all to improve the developer experience and achieve nohumanerrors.com
 When he's not working on his next talk or project idea, you may catch him as an organiser for PyCon Australia and Snow Gum Summit - Australia's 1st (and only) tech conference on snow.
 
-20260906
+20260806
 https://www.meetup.com/canberra-python-meetup-group/events/314223744
 🐍 Orchestration and Embracing Analytic Turtles
 What happens when 150 expert teams tackle the same question and same data? How to orchestrate small and large-scale analytic projects in Python?
