@@ -2,7 +2,7 @@
 
 ## Summary
 
-Thank you! Your grant fed nine Canberra Python User Group (CPUG) evenings between April and December 2026, and it carries over to cover a full year of meetups into 2027. The money was spent entirely on catering, so people could come straight from work without going hungry through a talk. A shared meal turns a 6 pm talk from "maybe next month" into "I'll be there", and the chat over pizza is where a grassroots community gets built.
+Thank you! Your AUD $1,500 grant fuelled nine Canberra Python User Group (CPUG) evenings between April and December 2026, and it carries over to cover a full year of meetups into 2027. The money was spent entirely on catering, so people could come straight from work without going hungry through a talk. A shared meal turns a 6 pm talk from "maybe next month" into "I'll be there", and the chat over pizza is where a grassroots community gets built.
 
 ## Nine meetings, April to December 2026
 
@@ -33,4 +33,5 @@ CPUG is run by volunteers, and the talks are given by community members. Your su
 
 Thank you, Linux Australia, for backing a small, local, volunteer-run group. Grassroots meetups are where many people first give a talk, find a collaborator or contribute to an open source project. Your grant has helped Canberra's Python community do that every month since April, and we look forward to reporting on the 2027 meetings too.
 
-The Canberra Python User Group organisers
+Jonah Sullivan, Evan Kohilas, Andrew Hicks and Caleb Ball  
+Canberra Python User Group organisers
