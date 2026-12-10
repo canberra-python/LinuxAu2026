@@ -10,15 +10,15 @@ We met on a Thursday evening each month, usually the first. That added up to nin
 
 | Date | Talk |
 | --- | --- |
-| 9 Apr | Brett Downing: [Writing Python for FPGAs](https://www.meetup.com/canberra-python-meetup-group/events/313751617), on Amaranth HDL and open source FPGA compilers |
-| 7 May | Harry Wu: [Training models from scratch in PyTorch](https://www.meetup.com/canberra-python-meetup-group/events/313751621) |
-| 4 Jun | Dr Timur Yusupov: [When document conversion fails quietly](https://www.meetup.com/canberra-python-meetup-group/events/313751627), on the open source any-doc-to-md project |
-| 2 Jul | Hugh Fisher: [Python HPC in 2026 with Mojo and CuPy](https://www.meetup.com/canberra-python-meetup-group/events/314223743) |
-| 6 Aug | Dr Charles T. Gray: [Orchestration and embracing analytic turtles](https://www.meetup.com/canberra-python-meetup-group/events/314223744) |
-| 3 Sep | Evan Kohilas: [From Meetup to YouTube: the why and how of talk recording](https://www.meetup.com/canberra-python-meetup-group/events/314223745) |
-| 1 Oct | Michelle "Mish" Duke: [How to build a conversational voice AI assistant](https://www.meetup.com/canberra-python-meetup-group/events/315983530) |
-| 5 Nov | Jonah Sullivan: [Git Blame: AI Edition](https://www.meetup.com/canberra-python-meetup-group/events/316413550), on AI coding, open source licences and provenance |
-| 3 Dec | Eight members: [Lightning talks](https://www.meetup.com/canberra-python-meetup-group/events/316678620), five minutes each |
+| 9 Apr | Brett Downing: [Writing Python for FPGAs](https://www.meetup.com/canberra-python-meetup-group/events/313751617) – Python hardware design with open FPGA toolchains |
+| 7 May | Harry Wu: [Training models from scratch in PyTorch](https://www.meetup.com/canberra-python-meetup-group/events/313751621) – Training a small language model live |
+| 4 Jun | Dr Timur Yusupov: [When document conversion fails quietly](https://www.meetup.com/canberra-python-meetup-group/events/313751627) – Making document conversion measurable and auditable |
+| 2 Jul | Hugh Fisher: [Python HPC in 2026 with Mojo and CuPy](https://www.meetup.com/canberra-python-meetup-group/events/314223743) – Fast GPU and HPC computing beyond NumPy |
+| 6 Aug | Dr Charles T. Gray: [Orchestration and embracing analytic turtles](https://www.meetup.com/canberra-python-meetup-group/events/314223744) – How 150 teams analysed identical data differently |
+| 3 Sep | Evan Kohilas: [From Meetup to YouTube: the why and how of talk recording](https://www.meetup.com/canberra-python-meetup-group/events/314223745) – Recording meetup talks and publishing them online |
+| 1 Oct | Michelle "Mish" Duke: [How to build a conversational voice AI assistant](https://www.meetup.com/canberra-python-meetup-group/events/315983530) – Voice AI assistant for Magic: The Gathering |
+| 5 Nov | Jonah Sullivan: [Git Blame: AI Edition](https://www.meetup.com/canberra-python-meetup-group/events/316413550) – AI-generated code, licences, copyright and provenance |
+| 3 Dec | Members: [Lightning talks](https://www.meetup.com/canberra-python-meetup-group/events/316678620) – Eight members, five minutes each |
 
 ## What the grant made possible
 
